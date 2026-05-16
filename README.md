@@ -72,12 +72,14 @@ reto-powerbi-ventas-objetivos/
 │
 └── data/
     ├── 1 - Ventas.xlsx
-    ├── 2 - Vendedores 2017.xlsx
-    ├── 2 - Vendedores 2018.xlsx
-    ├── 2 - Vendedores 2019.xlsx
-    ├── 2 - Vendedores 2020.xlsx
-    ├── 2 - Productos.xlsx
-    └── 4 - Objetivos.xlsx
+    ├── 3 - Productos.xlsx
+    ├── 4 - Objetivos.xlsx
+    │
+    └── 2 - Vendedores/
+        ├── 2 - Vendedores 2017.xlsx
+        ├── 2 - Vendedores 2018.xlsx
+        ├── 2 - Vendedores 2019.xlsx
+        └── 2 - Vendedores 2020.xlsx
 ```
 
 ---
